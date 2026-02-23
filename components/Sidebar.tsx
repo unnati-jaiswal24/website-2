@@ -699,7 +699,7 @@ export const DocsNav = ({
             </svg>
           </Button>
         </CollapsibleTrigger>
-        <CollapsibleContent className='ml-6 transition-all duration-500 ease-in-out data-[state=closed]:animate-[collapsible-up_0.5s_ease-in-out] data-[state=open]:animate-[collapsible-down_0.5s_ease-in-out] overflow-hidden max-h-80 overflow-y-auto'>
+        <CollapsibleContent className='ml-6 transition-all duration-500 ease-in-out data-[state=closed]:animate-[collapsible-up_0.5s_ease-in-out] data-[state=open]:animate-[collapsible-down_0.5s_ease-in-out] overflow-hidden max-h-80 overflow-y-auto scrollbar-hidden'>
           <div className='mt-2'>
             <DocLink
               uri='/understanding-json-schema/reference'
